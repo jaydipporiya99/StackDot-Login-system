@@ -1,0 +1,4 @@
+user register the page
+after login page redirect
+email and passsword are correct page login
+then show the data and logout page
